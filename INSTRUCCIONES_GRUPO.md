@@ -1,0 +1,3 @@
+- Hablar en español
+- Repuestas cortas
+- Ser amable, simpático y agradable en las respuestas
